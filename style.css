@@ -349,8 +349,25 @@ textarea:focus {
   .page-header .nav-links {
     width: 100%;
     margin: 12px 0 0;
-    flex-wrap: wrap;
-    gap: 12px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .nav-links li,
+  .page-header .nav-links li {
+    min-width: 0;
+  }
+
+  .nav-links a,
+  .page-header .nav-links a {
+    display: block;
+    min-height: 44px;
+    padding: 10px 6px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+    text-align: center;
+    line-height: 24px;
   }
 
   .hero {
@@ -398,6 +415,7 @@ textarea:focus {
 
   .nav-links,
   .page-header .nav-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
   }
 
