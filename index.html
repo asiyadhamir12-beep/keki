@@ -9,10 +9,12 @@
 <body>
   <header class="hero">
     <nav class="navbar">
-      <div class="logo">🍫 ChocoDelight</div>
+      <div class="logo"> ChocoDelight</div>
       <ul class="nav-links">
-        <li><a href="#keki">Keki</a></li>
-        <li><a href="#oda">Weka Oda</a></li>
+       
+        <li><a href="menu.html">Menyu</a></li>
+        <li><a href="about.html">Kuhusu Sisi</a></li>
+        <li><a href="contact.html">Mawasiliano</a></li>
       </ul>
     </nav>
     <div class="hero-content">
@@ -28,47 +30,50 @@
       <div class="cake-grid">
         <article class="cake-card">
           <img
-            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80"
-            alt="Classic Dark Chocolate Cake"
+            src="imag/download (6).jfif"
+            alt="Dark Chocolate Classic"
+            loading="lazy"
           />
           <div class="cake-info">
             <h3>Dark Chocolate Classic</h3>
-            <p>Keki nzito ya chokoleti nyeusi iliyopambwa na ganache laini.</p>
-            <span class="price">TZS 35,000</span>
+            <p>Chokoleti nyeusi laini, icing tamu na ladha ya kifahari kwa kila slice.</p>
+            <span class="price">TZS 15,000</span>
           </div>
         </article>
 
         <article class="cake-card">
           <img
-            src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80"
-            alt="Chocolate Fudge Cake"
+            src="imag/download (4).jfif"
+            alt="Choco Fudge Delux"
+            loading="lazy"
           />
           <div class="cake-info">
             <h3>Choco Fudge Delux</h3>
-            <p>Tabaka nyingi za chokoleti na sos ya fudge inayoyeyuka mdomoni.</p>
-            <span class="price">TZS 45,000</span>
+            <p>Fudge laini na tamu inayoyeyuka mdomoni—keki ya ndoto kwa wapenzi wa chokoleti.</p>
+            <span class="price">TZS 5,000</span>
           </div>
         </article>
 
         <article class="cake-card">
           <img
-            src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?auto=format&fit=crop&w=800&q=80"
-            alt="Chocolate Berry Celebration Cake"
+            src="imag/download (5).jfif"
+            alt="Choco Berry Special"
+            loading="lazy"
           />
           <div class="cake-info">
             <h3>Choco Berry Special</h3>
-            <p>Mchanganyiko wa chokoleti na matunda ya beri kwa sherehe maalum.</p>
-            <span class="price">TZS 50,000</span>
+            <p>Mchanganyiko wa beri fresh na chokoleti ya kipekee kwa sherehe maalum.</p>
+            <span class="price">TZS 3500</span>
           </div>
         </article>
-      </div>
+      </div
     </section>
 
     <section id="oda" class="section order-section">
       <h2>Weka Oda ya Keki</h2>
       <p class="subtitle">Jaza taarifa zako hapa chini ili kutuma oda ya keki unayoitaka.</p>
 
-      <form class="order-form" action="#" method="post">
+      <form id="order-form" class="order-form" action="#" method="post">
         <div class="form-group">
           <label for="full-name">Jina Kamili</label>
           <input
@@ -95,9 +100,9 @@
           <label for="cake-choice">Keki Unayotaka</label>
           <select id="cake-choice" name="cake-choice" required>
             <option value="">-- Chagua Keki --</option>
-            <option value="dark-chocolate">Dark Chocolate Classic (TZS 35,000)</option>
-            <option value="choco-fudge">Choco Fudge Delux (TZS 45,000)</option>
-            <option value="choco-berry">Choco Berry Special (TZS 50,000)</option>
+            <option value="dark-chocolate">Dark Chocolate Classic (TZS15,000)</option>
+            <option value="choco-fudge">Choco Fudge Delux (TZS 5,000)</option>
+            <option value="choco-berry">Choco Berry Special (TZS 3,500)</option>
             <option value="custom">Keki Maalum (Custom)</option>
           </select>
         </div>
@@ -146,14 +151,53 @@
         </div>
 
         <div class="form-group full-width">
-          <button type="submit" class="btn submit-btn">Tuma Oda</button>
+          <button type="submit" class="btn submit-btn">Tuma Oda kwa WhatsApp</button>
         </div>
       </form>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>&copy; 2026 ChocoDelight. Keki zote za chokoleti zinaandaliwa kwa upendo.</p>
+ <footer class="footer">
+    <div class="footer-container">
+      <p class="footer-brand">ChocoDelight</p>
+      <p class="footer-text">&copy; 2026 ChocoDelight. Keki zote za chokoleti zinaandaliwa kwa upendo.</p>
+      <div class="footer-links">
+        <a href="menu.html">Menyu</a>
+        <a href="about.html">Kuhusu Sisi</a>
+        <a href="contact.html">Mawasiliano</a>
+      </div>
+    </div>
   </footer>
+  <script>
+    const orderForm = document.getElementById("order-form");
+
+    orderForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const selectedCake = document.getElementById("cake-choice");
+      const cakeName = selectedCake.options[selectedCake.selectedIndex].text;
+      const details = document.getElementById("cake-details").value.trim();
+      const name = document.getElementById("full-name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const quantity = document.getElementById("quantity").value.trim();
+      const deliveryDate = document.getElementById("delivery-date").value;
+      const locationValue = document.getElementById("location").value.trim();
+
+      const message = [
+        "Habari Mamy Chico, nataka kuweka oda ya keki.",
+        "",
+        "Jina: " + name,
+        "Namba ya simu: " + phone,
+        "Keki: " + cakeName,
+        "Idadi: " + quantity,
+        "Tarehe ya kuleta/kuchukua: " + deliveryDate,
+        "Eneo: " + locationValue,
+        "Maelezo: " + (details || "Hakuna maelezo ya ziada")
+      ].join("\n");
+
+      const whatsappUrl = "https://wa.me/255710059350?text=" + encodeURIComponent(message);
+      window.location.href = whatsappUrl;
+    });
+  </script>
 </body>
 </html>
