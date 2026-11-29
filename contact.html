@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="sw">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mawasiliano - Mamy Chico</title>
+  <title>Contact - Mamy Chico</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,25 +11,25 @@
     <nav class="navbar">
       <a class="logo" href="index.html">Mamy Chico</a>
       <ul class="nav-links">
-        <li><a href="index.html">Nyumbani</a></li>
-        <li><a href="menu.html">Menyu</a></li>
-        <li><a href="about.html">Kuhusu Sisi</a></li>
-        <li><a href="contact.html" aria-current="page">Mawasiliano</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main class="section">
-    <h1>Wasiliana Nasi</h1>
-    <p class="subtitle">Kwa oda, maelezo au maswali, tafadhali tumia taarifa zifuatazo.</p>
+    <h1>Contact Us</h1>
+    <p class="subtitle">For orders, information or questions, please use the details below.</p>
 
     <div class="contact-layout">
       <section class="info-card">
-        <h2>Taarifa za Mawasiliano</h2>
+        <h2>Contact Information</h2>
         <address>
-          Jina maarufu: Mamy Chico<br>
-          Simu: <a href="tel:+255710059350">0710 059 350</a><br>
-          Eneo: Bub u b, Zanzibar
+          Name: Mamy Chico<br>
+          Phone: <a href="tel:+255710059350">0710 059 350</a><br>
+          Location: Bub u b, Zanzibar
         </address>
         <a
           class="btn"
@@ -38,45 +38,68 @@
           rel="noopener noreferrer"
           style="margin-top: 16px;"
         >
-          Tuma Ujumbe WhatsApp
+          Send a WhatsApp Message
         </a>
       </section>
 
       <section class="info-card">
-        <h2>Tuma Ujumbe</h2>
-        <form class="order-form" action="#" method="post">
+        <h2>Send a Message</h2>
+        <form id="contact-form" class="order-form" action="#" method="post">
           <div class="form-group">
-            <label for="contact-name">Jina</label>
+            <label for="contact-name">Name</label>
             <input type="text" id="contact-name" name="name" required>
           </div>
           <div class="form-group">
-            <label for="contact-email">Barua pepe</label>
+            <label for="contact-email">Email</label>
             <input type="email" id="contact-email" name="email" required>
           </div>
           <div class="form-group full-width">
-            <label for="message">Ujumbe</label>
+            <label for="message">Message</label>
             <textarea id="message" name="message" rows="4" required></textarea>
           </div>
           <div class="form-group full-width">
-            <button class="btn submit-btn" type="submit">Tuma Ujumbe</button>
+            <button class="btn submit-btn" type="submit">Send Message</button>
           </div>
         </form>
       </section>
     </div>
 
-    <a class="btn back-btn" href="index.html">Rudi Nyumbani</a>
+    <a class="btn back-btn" href="index.html">Back to Home</a>
   </main>
 
   <footer class="footer">
     <div class="footer-container">
       <p class="footer-brand">Mamy Chico</p>
-      <p class="footer-text">&copy; 2026 Mamy Chico. Keki zote zinaandaliwa kwa upendo.</p>
+      <p class="footer-text">&copy; 2026 Mamy Chico. All cakes are made with love.</p>
       <div class="footer-links">
-        <a href="menu.html">Menyu</a>
-        <a href="about.html">Kuhusu Sisi</a>
-        <a href="contact.html">Mawasiliano</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
       </div>
     </div>
   </footer>
+  <script>
+    const contactForm = document.getElementById("contact-form");
+
+    contactForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const name = document.getElementById("contact-name").value.trim();
+      const email = document.getElementById("contact-email").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      const whatsappMessage = [
+        "Hello Mamy Chico,",
+        "",
+        "Name: " + name,
+        "Email: " + email,
+        "Message: " + message
+      ].join("\n");
+
+      window.location.href =
+        "https://wa.me/255710059350?text=" +
+        encodeURIComponent(whatsappMessage);
+    });
+  </script>
 </body>
 </html>

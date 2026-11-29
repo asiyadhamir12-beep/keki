@@ -1,32 +1,32 @@
 <!DOCTYPE html>
-<html lang="sw">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mamy Chico - Keki za Chokoleti</title>
+  <title>Mamy Chico - Chocolate Cakes</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="hero">
     <nav class="navbar">
-      <div class="logo">Mamy Chico</div>
+      <a class="logo" href="index.html">Mamy Chico</a>
       <ul class="nav-links">
-       
-        <li><a href="menu.html">Menyu</a></li>
-        <li><a href="about.html">Kuhusu Sisi</a></li>
-        <li><a href="contact.html">Mawasiliano</a></li>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
     <div class="hero-content">
-      <h1>Keki Tamu za Chokoleti</h1>
-      <p>Chagua keki unayoipenda na uweke oda yako kwa urahisi.</p>
-      <a href="#oda" class="btn">Weka Oda Sasa</a>
+      <h1>Delicious Chocolate Cakes</h1>
+      <p>Choose your favorite cake and place your order easily.</p>
+      <a href="#oda" class="btn">Order Now</a>
     </div>
   </header>
 
   <main>
     <section id="keki" class="section">
-      <h2>Chagua Keki Unayotaka</h2>
+      <h2>Choose Your Cake</h2>
       <div class="cake-grid">
         <article class="cake-card">
           <img
@@ -36,7 +36,7 @@
           />
           <div class="cake-info">
             <h3>Dark Chocolate Classic</h3>
-            <p>Chokoleti nyeusi laini, icing tamu na ladha ya kifahari kwa kila slice.</p>
+            <p>Soft dark chocolate cake with sweet icing and rich flavor in every slice.</p>
             <span class="price">TZS 15,000</span>
           </div>
         </article>
@@ -49,7 +49,7 @@
           />
           <div class="cake-info">
             <h3>Choco Fudge Delux</h3>
-            <p>Fudge laini na tamu inayoyeyuka mdomoni—keki ya ndoto kwa wapenzi wa chokoleti.</p>
+            <p>Soft, sweet fudge that melts in your mouth, perfect for chocolate lovers.</p>
             <span class="price">TZS 5,000</span>
           </div>
         </article>
@@ -62,7 +62,7 @@
           />
           <div class="cake-info">
             <h3>Choco Berry Special</h3>
-            <p>Mchanganyiko wa beri fresh na chokoleti ya kipekee kwa sherehe maalum.</p>
+            <p>A special mix of fresh berries and premium chocolate for memorable celebrations.</p>
             <span class="price">TZS 3500</span>
           </div>
         </article>
@@ -70,45 +70,45 @@
     </section>
 
     <section id="oda" class="section order-section">
-      <h2>Weka Oda ya Keki</h2>
-      <p class="subtitle">Jaza taarifa zako hapa chini ili kutuma oda ya keki unayoitaka.</p>
+      <h2>Place a Cake Order</h2>
+      <p class="subtitle">Complete the form below to send your cake order.</p>
 
       <form id="order-form" class="order-form" action="#" method="post">
         <div class="form-group">
-          <label for="full-name">Jina Kamili</label>
+          <label for="full-name">Full Name</label>
           <input
             type="text"
             id="full-name"
             name="full-name"
-            placeholder="Mfano: Amina Hassan"
+            placeholder="Example: Amina Hassan"
             required
           />
         </div>
 
         <div class="form-group">
-          <label for="phone">Namba ya Simu</label>
+          <label for="phone">Phone Number</label>
           <input
             type="tel"
             id="phone"
             name="phone"
-            placeholder="Mfano: +255 712 345 678"
+            placeholder="Example: +255 712 345 678"
             required
           />
         </div>
 
         <div class="form-group">
-          <label for="cake-choice">Keki Unayotaka</label>
+          <label for="cake-choice">Cake You Want</label>
           <select id="cake-choice" name="cake-choice" required>
-            <option value="">-- Chagua Keki --</option>
+            <option value="">-- Choose a Cake --</option>
             <option value="dark-chocolate">Dark Chocolate Classic (TZS15,000)</option>
             <option value="choco-fudge">Choco Fudge Delux (TZS 5,000)</option>
             <option value="choco-berry">Choco Berry Special (TZS 3,500)</option>
-            <option value="custom">Keki Maalum (Custom)</option>
+            <option value="custom">Custom Cake</option>
           </select>
         </div>
 
         <div class="form-group">
-          <label for="quantity">Idadi ya Keki</label>
+          <label for="quantity">Quantity</label>
           <input
             type="number"
             id="quantity"
@@ -120,7 +120,7 @@
         </div>
 
         <div class="form-group">
-          <label for="delivery-date">Tarehe ya Kuletewa / Kuchukua</label>
+          <label for="delivery-date">Delivery / Pickup Date</label>
           <input
             type="date"
             id="delivery-date"
@@ -130,28 +130,28 @@
         </div>
 
         <div class="form-group">
-          <label for="location">Eneo la Kuletewa</label>
+          <label for="location">Delivery Location</label>
           <input
             type="text"
             id="location"
             name="location"
-            placeholder="Mfano: Stone Town / Kariakoo"
+            placeholder="Example: Stone Town / Kariakoo"
             required
           />
         </div>
 
         <div class="form-group full-width">
-          <label for="cake-details">Maelezo ya Keki Unayoitaka (Rangi, Ujumbe, Ukubwa)</label>
+          <label for="cake-details">Cake Details (Color, Message, Size)</label>
           <textarea
             id="cake-details"
             name="cake-details"
             rows="4"
-            placeholder="Eleza muundo wa keki, ujumbe utakaowekwa juu, au mzio (allergies) wowote..."
+            placeholder="Describe the cake design, top message, size, or allergies..."
           ></textarea>
         </div>
 
         <div class="form-group full-width">
-          <button type="submit" class="btn submit-btn">Tuma Oda kwa WhatsApp</button>
+          <button type="submit" class="btn submit-btn">Send Order via WhatsApp</button>
         </div>
       </form>
     </section>
@@ -160,11 +160,11 @@
  <footer class="footer">
     <div class="footer-container">
       <p class="footer-brand">Mamy Chico</p>
-      <p class="footer-text">&copy; 2026 Mamy Chico. Keki zote za chokoleti zinaandaliwa kwa upendo.</p>
+      <p class="footer-text">&copy; 2026 Mamy Chico. All chocolate cakes are made with love.</p>
       <div class="footer-links">
-        <a href="menu.html">Menyu</a>
-        <a href="about.html">Kuhusu Sisi</a>
-        <a href="contact.html">Mawasiliano</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
       </div>
     </div>
   </footer>
@@ -184,15 +184,15 @@
       const locationValue = document.getElementById("location").value.trim();
 
       const message = [
-        "Habari Mamy Chico, nataka kuweka oda ya keki.",
+        "Hello Mamy Chico, I would like to place a cake order.",
         "",
-        "Jina: " + name,
-        "Namba ya simu: " + phone,
-        "Keki: " + cakeName,
-        "Idadi: " + quantity,
-        "Tarehe ya kuleta/kuchukua: " + deliveryDate,
-        "Eneo: " + locationValue,
-        "Maelezo: " + (details || "Hakuna maelezo ya ziada")
+        "Name: " + name,
+        "Phone: " + phone,
+        "Cake: " + cakeName,
+        "Quantity: " + quantity,
+        "Delivery/Pickup Date: " + deliveryDate,
+        "Location: " + locationValue,
+        "Details: " + (details || "No additional details")
       ].join("\n");
 
       const whatsappUrl = "https://wa.me/255710059350?text=" + encodeURIComponent(message);
