@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChocoDelight - Keki za Chokoleti</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <div class="logo">🍫 ChocoDelight</div>
+      <ul class="nav-links">
+        <li><a href="#keki">Keki</a></li>
+        <li><a href="#oda">Weka Oda</a></li>
+      </ul>
+    </nav>
+    <div class="hero-content">
+      <h1>Keki Tamu za Chokoleti</h1>
+      <p>Chagua keki unayoipenda na uweke oda yako kwa urahisi.</p>
+      <a href="#oda" class="btn">Weka Oda Sasa</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="keki" class="section">
+      <h2>Chagua Keki Unayotaka</h2>
+      <div class="cake-grid">
+        <article class="cake-card">
+          <img
+            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80"
+            alt="Classic Dark Chocolate Cake"
+          />
+          <div class="cake-info">
+            <h3>Dark Chocolate Classic</h3>
+            <p>Keki nzito ya chokoleti nyeusi iliyopambwa na ganache laini.</p>
+            <span class="price">TZS 35,000</span>
+          </div>
+        </article>
+
+        <article class="cake-card">
+          <img
+            src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80"
+            alt="Chocolate Fudge Cake"
+          />
+          <div class="cake-info">
+            <h3>Choco Fudge Delux</h3>
+            <p>Tabaka nyingi za chokoleti na sos ya fudge inayoyeyuka mdomoni.</p>
+            <span class="price">TZS 45,000</span>
+          </div>
+        </article>
+
+        <article class="cake-card">
+          <img
+            src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?auto=format&fit=crop&w=800&q=80"
+            alt="Chocolate Berry Celebration Cake"
+          />
+          <div class="cake-info">
+            <h3>Choco Berry Special</h3>
+            <p>Mchanganyiko wa chokoleti na matunda ya beri kwa sherehe maalum.</p>
+            <span class="price">TZS 50,000</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="oda" class="section order-section">
+      <h2>Weka Oda ya Keki</h2>
+      <p class="subtitle">Jaza taarifa zako hapa chini ili kutuma oda ya keki unayoitaka.</p>
+
+      <form class="order-form" action="#" method="post">
+        <div class="form-group">
+          <label for="full-name">Jina Kamili</label>
+          <input
+            type="text"
+            id="full-name"
+            name="full-name"
+            placeholder="Mfano: Amina Hassan"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Namba ya Simu</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Mfano: +255 712 345 678"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="cake-choice">Keki Unayotaka</label>
+          <select id="cake-choice" name="cake-choice" required>
+            <option value="">-- Chagua Keki --</option>
+            <option value="dark-chocolate">Dark Chocolate Classic (TZS 35,000)</option>
+            <option value="choco-fudge">Choco Fudge Delux (TZS 45,000)</option>
+            <option value="choco-berry">Choco Berry Special (TZS 50,000)</option>
+            <option value="custom">Keki Maalum (Custom)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="quantity">Idadi ya Keki</label>
+          <input
+            type="number"
+            id="quantity"
+            name="quantity"
+            min="1"
+            value="1"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="delivery-date">Tarehe ya Kuletewa / Kuchukua</label>
+          <input
+            type="date"
+            id="delivery-date"
+            name="delivery-date"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="location">Eneo la Kuletewa</label>
+          <input
+            type="text"
+            id="location"
+            name="location"
+            placeholder="Mfano: Stone Town / Kariakoo"
+            required
+          />
+        </div>
+
+        <div class="form-group full-width">
+          <label for="cake-details">Maelezo ya Keki Unayoitaka (Rangi, Ujumbe, Ukubwa)</label>
+          <textarea
+            id="cake-details"
+            name="cake-details"
+            rows="4"
+            placeholder="Eleza muundo wa keki, ujumbe utakaowekwa juu, au mzio (allergies) wowote..."
+          ></textarea>
+        </div>
+
+        <div class="form-group full-width">
+          <button type="submit" class="btn submit-btn">Tuma Oda</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 ChocoDelight. Keki zote za chokoleti zinaandaliwa kwa upendo.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,228 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fffaf5;
+  color: #2b1810;
+  line-height: 1.6;
+}
+
+/* Sehemu ya Juu / Hero */
+.hero {
+  background: linear-gradient(rgba(30, 14, 7, 0.72), rgba(30, 14, 7, 0.72)),
+    url("https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1400&q=80")
+      center/cover no-repeat;
+  color: #ffffff;
+  min-height: 65vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 6%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #f3b882;
+}
+
+.hero-content {
+  max-width: 600px;
+  margin: auto 0;
+  padding: 40px 0;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 24px;
+  color: #f7e9dc;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #d97724;
+  color: #ffffff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.btn:hover {
+  background-color: #b55d12;
+}
+
+/* Sehemu Kuu */
+.section {
+  padding: 60px 6%;
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #3b1e12;
+}
+
+.subtitle {
+  text-align: center;
+  color: #6b4c3b;
+  margin-bottom: 32px;
+}
+
+/* Kadi za Keki */
+.cake-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.cake-card {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(43, 24, 16, 0.08);
+  transition: transform 0.25s ease;
+}
+
+.cake-card:hover {
+  transform: translateY(-4px);
+}
+
+.cake-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.cake-info {
+  padding: 18px;
+}
+
+.cake-info h3 {
+  margin-bottom: 8px;
+  color: #2b1810;
+}
+
+.cake-info p {
+  font-size: 0.95rem;
+  color: #5c4033;
+  margin-bottom: 12px;
+}
+
+.price {
+  display: inline-block;
+  font-weight: bold;
+  color: #b55d12;
+  font-size: 1.05rem;
+}
+
+/* Fomu ya Kuweka Oda */
+.order-section {
+  background-color: #f6ebe1;
+  border-radius: 18px;
+  margin-bottom: 50px;
+}
+
+.order-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #3b1e12;
+}
+
+input,
+select,
+textarea {
+  padding: 12px 14px;
+  border: 1px solid #d4b8a3;
+  border-radius: 8px;
+  background-color: #ffffff;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #2b1810;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #d97724;
+  border-color: #d97724;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 1.05rem;
+}
+
+/* Footer */
+.footer {
+  background-color: #2b1810;
+  color: #f7e9dc;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+/* Simu / Skrini Ndogo */
+@media (max-width: 700px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .order-form {
+    grid-template-columns: 1fr;
+  }
+}
